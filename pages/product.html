@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Product | TAKEOFF CLOTHING</title>
+</head>
+<body data-page="product">
+{{> header}}
+<main id="main">
+  <div class="container breadcrumb"><a href="/shop">&larr; Back to shop</a></div>
+  <section class="container product-detail" id="product-root" aria-live="polite">
+    <div class="skeleton-gallery"></div>
+    <div class="skeleton-lines"></div>
+  </section>
+
+  <section class="section container" id="related-section" hidden>
+    <div class="section-head"><h2>You may also like</h2></div>
+    <div class="grid products" id="related-grid"></div>
+  </section>
+</main>
+{{> footer}}
+<script src="/js/site.js" defer></script>
+<script src="/js/product.js" defer></script>
+</body>
+</html>

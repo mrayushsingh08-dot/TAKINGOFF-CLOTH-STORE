@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Dashboard | TAKEOFF CLOTHING Admin</title>
+</head>
+<body class="admin-body">
+{{> header}}
+<main class="admin-main">
+  <div class="admin-title"><h1>Dashboard</h1><a class="btn btn-outline btn-sm" href="/api/admin/backup" download>Download database backup</a></div>
+  <section class="stat-grid" id="stats" aria-live="polite">
+    <div class="stat"><span class="stat-num">–</span><span class="stat-label">Total products</span></div>
+    <div class="stat"><span class="stat-num">–</span><span class="stat-label">Total orders</span></div>
+    <div class="stat"><span class="stat-num">–</span><span class="stat-label">Pending orders</span></div>
+    <div class="stat"><span class="stat-num">–</span><span class="stat-label">Sold out products</span></div>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><h2>Recent orders</h2><a class="link-arrow" href="/admin/orders">All orders</a></div>
+    <div id="recent-orders"><p class="muted">Loading…</p></div>
+  </section>
+  <p class="muted" style="font-size:.85rem">Tip: download a backup regularly. It contains all your products and orders.</p>
+</main>
+<script src="/js/admin/admin.js" defer></script>
+<script src="/js/admin/dashboard.js" defer></script>
+</body>
+</html>

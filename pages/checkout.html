@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Checkout | TAKEOFF CLOTHING</title>
+  <meta name="robots" content="noindex">
+</head>
+<body data-page="checkout">
+{{> header}}
+<main id="main">
+  <section class="page-head container"><h1>Checkout</h1><p class="muted">No account needed. Just tell us where to deliver.</p></section>
+  <section class="container checkout-layout section-tight">
+    <form id="checkout-form" class="checkout-form" novalidate>
+      <div class="form-card">
+        <h2>Delivery details</h2>
+        <div class="field"><label for="fullName">Full name</label><input id="fullName" name="fullName" type="text" autocomplete="name" maxlength="80" required><p class="field-error" data-error-for="fullName"></p></div>
+        <div class="field"><label for="mobile">Mobile number</label><input id="mobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10-digit mobile number" maxlength="16" required><p class="field-error" data-error-for="mobile"></p></div>
+        <div class="field"><label for="address">Complete address</label><textarea id="address" name="address" rows="3" autocomplete="street-address" placeholder="House no., street, area, landmark" maxlength="300" required></textarea><p class="field-error" data-error-for="address"></p></div>
+        <div class="field-row">
+          <div class="field"><label for="city">City</label><input id="city" name="city" type="text" autocomplete="address-level2" maxlength="60" required><p class="field-error" data-error-for="city"></p></div>
+          <div class="field"><label for="pincode">PIN code</label><input id="pincode" name="pincode" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="6" required><p class="field-error" data-error-for="pincode"></p></div>
+        </div>
+        <div class="field"><label for="state">State</label><select id="state" name="state" autocomplete="address-level1" required><option value="">Select state</option></select><p class="field-error" data-error-for="state"></p></div>
+        <div class="field"><label for="notes">Order notes <span class="muted">(optional)</span></label><textarea id="notes" name="notes" rows="2" maxlength="300" placeholder="Anything we should know?"></textarea></div>
+        <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      </div>
+
+      <div class="form-card">
+        <h2>Payment</h2>
+        <label class="radio-card"><input type="radio" name="paymentMethod" value="COD" checked><span><strong>Cash on Delivery</strong><small>Pay in cash when the order arrives.</small></span></label>
+        <label class="radio-card"><input type="radio" name="paymentMethod" value="WHATSAPP_UPI"><span><strong>UPI / WhatsApp confirmation</strong><small>The shop will confirm your order and share UPI payment details on WhatsApp.</small></span></label>
+      </div>
+
+      <p class="form-error" id="form-error" role="alert" hidden></p>
+      <button class="btn btn-dark btn-block btn-lg" type="submit" id="place-order">Place order</button>
+    </form>
+
+    <aside class="summary-card" aria-label="Order summary" id="summary-card">
+      <h2>Order summary</h2>
+      <div id="summary-lines"><p class="muted">Loading…</p></div>
+      <dl class="totals">
+        <div><dt>Subtotal</dt><dd id="sum-subtotal">–</dd></div>
+        <div><dt>Delivery</dt><dd>Confirmed by shop</dd></div>
+        <div class="grand"><dt>Total</dt><dd id="sum-total">–</dd></div>
+      </dl>
+      <a class="link-arrow" href="/cart">&larr; Edit cart</a>
+    </aside>
+  </section>
+</main>
+{{> footer}}
+<script src="/js/site.js" defer></script>
+<script src="/js/checkout.js" defer></script>
+</body>
+</html>

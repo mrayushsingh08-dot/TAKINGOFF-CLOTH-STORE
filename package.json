@@ -1,0 +1,27 @@
+{
+  "name": "clothing-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal e-commerce website for a single clothing shop (Node.js + SQLite locally / Neon PostgreSQL on Vercel + Cloudinary)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server.js",
+    "init-db": "node --disable-warning=ExperimentalWarning scripts/init-db.js",
+    "seed": "node --disable-warning=ExperimentalWarning scripts/init-db.js --seed",
+    "create-admin": "node --disable-warning=ExperimentalWarning scripts/create-admin.js",
+    "clear-samples": "node --disable-warning=ExperimentalWarning scripts/clear-samples.js",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 \"tests/*.test.js\"",
+    "init-db:neon": "node --disable-warning=ExperimentalWarning -r ./scripts/use-postgres.js scripts/init-db.js",
+    "seed:neon": "node --disable-warning=ExperimentalWarning -r ./scripts/use-postgres.js scripts/init-db.js --seed",
+    "create-admin:neon": "node --disable-warning=ExperimentalWarning -r ./scripts/use-postgres.js scripts/create-admin.js",
+    "test:pg": "node -r ./scripts/require-test-db.js --disable-warning=ExperimentalWarning --test --test-concurrency=1 \"tests/*.test.js\""
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "pg": "^8.16.0"
+  }
+}

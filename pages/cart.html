@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Your cart | TAKEOFF CLOTHING</title>
+  <meta name="robots" content="noindex">
+</head>
+<body data-page="cart">
+{{> header}}
+<main id="main">
+  <section class="page-head container"><h1>Your cart</h1></section>
+  <section class="container section-tight" id="cart-root" aria-live="polite">
+    <p class="muted">Loading your cart…</p>
+  </section>
+</main>
+{{> footer}}
+<script src="/js/site.js" defer></script>
+<script src="/js/cart.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Contact | TAKEOFF CLOTHING</title>
+  <meta name="description" content="Get in touch with {{shopName}}.">
+</head>
+<body data-page="contact">
+{{> header}}
+<main id="main">
+  <section class="page-head container"><h1>Contact us</h1><p class="muted">Questions about sizes, stock or your order? We are happy to help.</p></section>
+  <section class="container section-tight contact-layout">
+    <div class="form-card">
+      <h2>Reach the shop</h2>
+      <ul class="contact-list contact-list-lg">{{{contactList}}}</ul>
+      <div class="contact-actions">{{{whatsappButton}}} {{{callButton}}}</div>
+    </div>
+    <div class="form-card">
+      <h2>Ordering is simple</h2>
+      <ol class="steps">
+        <li>Browse the shop and pick your size.</li>
+        <li>Add items to your cart and check out with your delivery details.</li>
+        <li>Pay by cash on delivery, or by UPI after the shop confirms on WhatsApp.</li>
+      </ol>
+      <a class="btn btn-outline" href="/shop">Start shopping</a>
+    </div>
+  </section>
+</main>
+{{> footer}}
+<script src="/js/site.js" defer></script>
+</body>
+</html>

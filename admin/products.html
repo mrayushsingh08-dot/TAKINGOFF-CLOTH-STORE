@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Products | TAKEOFF CLOTHING Admin</title>
+</head>
+<body class="admin-body">
+{{> header}}
+<main class="admin-main">
+  <div class="admin-title"><h1>Products</h1><button class="btn btn-dark btn-sm" type="button" id="add-product">+ Add product</button></div>
+  <div class="toolbar">
+    <form id="product-search-form" class="search-box" role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <input id="product-search" type="search" placeholder="Search products" aria-label="Search products" maxlength="60" autocomplete="off">
+    </form>
+  </div>
+  <div id="product-list" aria-live="polite"><p class="muted">Loading…</p></div>
+</main>
+
+<dialog id="product-dialog" class="dialog">
+  <form id="product-form" novalidate>
+    <div class="dialog-head"><h2 id="dialog-title">Add product</h2><button type="button" class="icon-btn" id="dialog-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="dialog-body">
+      <div class="field"><label for="f-name">Product name</label><input id="f-name" name="name" type="text" maxlength="150" required></div>
+      <div class="field-row">
+        <div class="field"><label for="f-category">Category</label><select id="f-category" name="category" required></select></div>
+        <div class="field"><label for="f-price">Selling price (&#8377;)</label><input id="f-price" name="sellingPrice" type="text" inputmode="numeric" required></div>
+      </div>
+      <div class="field"><label for="f-mrp">MRP / original price (&#8377;) <span class="muted">optional</span></label><input id="f-mrp" name="mrp" type="text" inputmode="numeric" placeholder="Leave empty if there is no discount"></div>
+      <div class="field"><label for="f-desc">Description</label><textarea id="f-desc" name="description" rows="3" maxlength="2000" placeholder="Fabric, fit, care instructions…"></textarea></div>
+
+      <fieldset class="field sizes-box">
+        <legend>Sizes &amp; stock</legend>
+        <p class="muted help">Type how many pieces you have for each size. Leave empty if you do not sell that size. <strong>0</strong> shows the size as sold out.</p>
+        <div class="sizes-grid" id="sizes-grid"></div>
+      </fieldset>
+
+      <div class="field">
+        <label>Photos</label>
+        <p class="muted help">The first photo is the cover. Add up to 8 photos.</p>
+        <div class="photo-grid" id="photo-grid"></div>
+        <div class="photo-buttons">
+          <button type="button" class="btn btn-outline btn-sm" id="take-photo">Take photo</button>
+          <button type="button" class="btn btn-outline btn-sm" id="choose-photos">Choose from gallery</button>
+        </div>
+        <input type="file" id="camera-input" accept="image/*" capture="environment" hidden>
+        <input type="file" id="gallery-input" accept="image/jpeg,image/png,image/webp,image/*" multiple hidden>
+      </div>
+
+      <label class="check"><input type="checkbox" name="isFeatured"> Show in "Featured" on the home page</label>
+      <label class="check"><input type="checkbox" name="isSoldOut"> Mark as Sold Out (hides all sizes from customers)</label>
+
+      <p class="form-error" id="product-error" role="alert" hidden></p>
+    </div>
+    <div class="dialog-foot">
+      <button type="button" class="btn btn-outline" id="dialog-cancel">Cancel</button>
+      <button type="submit" class="btn btn-dark" id="save-product">Save product</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="/js/admin/admin.js" defer></script>
+<script src="/js/admin/products.js" defer></script>
+</body>
+</html>

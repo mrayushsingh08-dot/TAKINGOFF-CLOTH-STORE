@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Orders | TAKEOFF CLOTHING Admin</title>
+</head>
+<body class="admin-body">
+{{> header}}
+<main class="admin-main">
+  <div class="admin-title"><h1>Orders</h1></div>
+  <div class="toolbar">
+    <form id="order-search-form" class="search-box" role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <input id="order-search" type="search" placeholder="Search order ID, name or mobile" aria-label="Search orders" maxlength="60" autocomplete="off">
+    </form>
+  </div>
+  <div class="chips" id="status-chips" aria-label="Filter by status"></div>
+  <div id="orders-list" aria-live="polite"><p class="muted">Loading…</p></div>
+</main>
+<script src="/js/admin/admin.js" defer></script>
+<script src="/js/admin/orders.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Collections | TAKEOFF CLOTHING</title>
+  <meta name="description" content="Shop {{shopName}} by category.">
+</head>
+<body data-page="collections">
+{{> header}}
+<main id="main">
+  <section class="page-head container"><h1>Collections</h1><p class="muted">Find what you are looking for by category.</p></section>
+  <section class="container section-tight">
+    <div class="collection-grid" id="collection-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div>
+  </section>
+</main>
+{{> footer}}
+<script src="/js/site.js" defer></script>
+<script src="/js/collections.js" defer></script>
+</body>
+</html>

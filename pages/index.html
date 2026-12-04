@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>TAKEOFF CLOTHING | {{tagline}}</title>
+  <meta name="description" content="{{tagline}}. Shop shirts, tees, kurtas, dresses and more with cash on delivery.">
+</head>
+<body data-page="home">
+{{> header}}
+<main id="main">
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">New season</p>
+        <h1>{{heroTitle}}</h1>
+        <p class="hero-sub">{{heroSubtitle}}</p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="/shop">Shop now</a>
+          <a class="btn btn-outline" href="/collections">Browse collections</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="{{heroImage}}" alt="Featured clothing" width="800" height="1000" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section class="section container" id="categories-section" hidden>
+    <div class="section-head"><h2>Shop by category</h2><a class="link-arrow" href="/collections">All collections</a></div>
+    <div class="category-row" id="category-row"></div>
+  </section>
+
+  <section class="section container" id="featured-section" hidden>
+    <div class="section-head"><h2>Featured</h2><a class="link-arrow" href="/shop">View all</a></div>
+    <div class="grid products" id="featured-grid"></div>
+  </section>
+
+  <section class="section container" id="new-section">
+    <div class="section-head"><h2>New arrivals</h2><a class="link-arrow" href="/shop?sort=newest">See more</a></div>
+    <div class="grid products" id="new-grid"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div>
+  </section>
+
+  <section class="trust">
+    <div class="container trust-grid">
+      <div><strong>Cash on Delivery</strong><span>Pay when your order arrives</span></div>
+      <div><strong>Sizes S to XXL</strong><span>Pick your size before you order</span></div>
+      <div><strong>Personal support</strong><span>Chat with the shop on WhatsApp</span></div>
+    </div>
+  </section>
+</main>
+{{> footer}}
+<script src="/js/site.js" defer></script>
+<script src="/js/home.js" defer></script>
+</body>
+</html>

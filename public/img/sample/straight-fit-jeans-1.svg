@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" role="img">
+  <rect x="-100" y="-100" width="900" height="1100" fill="#e3ddd2"/>
+  <ellipse cx="300" cy="730" rx="190" ry="16" fill="#000" opacity=".07"/>
+  
+    <path d="M212 170 H388 L416 664 H318 L300 372 L282 664 H184 Z" fill="#4d6280" stroke="#303d4f" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M212 170 H388 V206 H212 Z" fill="#41526c" stroke="#303d4f" stroke-width="2.5"/>
+    <path d="M300 206 V318" stroke="#303d4f" stroke-width="2.5"/>
+    <path d="M300 206 Q268 256 282 322" fill="none" stroke="#303d4f" stroke-width="2.2" stroke-dasharray="6 5"/>
+    <path d="M216 206 Q240 266 284 266" fill="none" stroke="#303d4f" stroke-width="2.2"/>
+    <path d="M384 206 Q360 266 316 266" fill="none" stroke="#303d4f" stroke-width="2.2"/>
+    <rect x="228" y="164" width="8" height="30" rx="2" fill="#3c4c64"/><rect x="264" y="164" width="8" height="30" rx="2" fill="#3c4c64"/><rect x="328" y="164" width="8" height="30" rx="2" fill="#3c4c64"/><rect x="364" y="164" width="8" height="30" rx="2" fill="#3c4c64"/>
+    <path d="M188 640 H282 M318 640 H412" stroke="#303d4f" stroke-width="2" opacity=".5"/>
+</svg>

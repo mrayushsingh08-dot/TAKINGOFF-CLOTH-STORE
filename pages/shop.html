@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Shop | TAKEOFF CLOTHING</title>
+  <meta name="description" content="Browse all clothing at {{shopName}}.">
+</head>
+<body data-page="shop">
+{{> header}}
+<main id="main">
+  <section class="page-head container">
+    <h1>Shop</h1>
+    <p class="muted" id="result-count" aria-live="polite">Loading…</p>
+  </section>
+
+  <section class="container shop-toolbar">
+    <form id="search-form" class="search-box" role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <input id="search-input" type="search" placeholder="Search products" aria-label="Search products" maxlength="60" autocomplete="off">
+    </form>
+    <label class="select-wrap">
+      <span class="visually-hidden">Sort by</span>
+      <select id="sort-select">
+        <option value="newest">Newest first</option>
+        <option value="price_asc">Price: low to high</option>
+        <option value="price_desc">Price: high to low</option>
+      </select>
+    </label>
+  </section>
+
+  <div class="container"><div class="chips" id="category-chips" aria-label="Categories"></div></div>
+
+  <section class="container section-tight">
+    <div class="grid products" id="product-grid" aria-busy="true">
+      <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
+    </div>
+    <div class="empty" id="empty-state" hidden>
+      <h2>No products found</h2>
+      <p>Try a different search or category.</p>
+      <button class="btn btn-outline" type="button" id="reset-filters">Clear filters</button>
+    </div>
+  </section>
+</main>
+{{> footer}}
+<script src="/js/site.js" defer></script>
+<script src="/js/shop.js" defer></script>
+</body>
+</html>
