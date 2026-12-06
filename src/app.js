@@ -109,8 +109,15 @@ function createRequestHandler() {
     let url;
     try {
       url = new URL(req.url, 'http://localhost');
-      pathname = decodeURIComponent(url.pathname);
-      console.log('[ROUTE DEBUG]', req.method, req.url, '=>', pathname);
+
+const vercelPath = url.searchParams.get('__vercel_path');
+pathname = decodeURIComponent(vercelPath || url.pathname);
+
+if (vercelPath) {
+  url.searchParams.delete('__vercel_path');
+}
+
+console.log('[ROUTE DEBUG]', req.method, req.url, '=>', pathname);
     } catch {
       return json(res, 400, { error: 'Bad request' });
     }
