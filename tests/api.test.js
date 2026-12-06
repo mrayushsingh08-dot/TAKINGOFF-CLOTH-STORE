@@ -29,7 +29,7 @@ describe('public pages and catalogue', () => {
   test('unknown page gives 404 page, static files and traversal are safe', async () => {
     assert.equal((await pub.get('/does-not-exist')).status, 404);
     assert.equal((await pub.get('/css/store.css')).status, 200);
-    assert.equal((await pub.get('/img/hero.svg')).status, 200);
+    assert.equal((await pub.get('/img/hero.png')).status, 200);
     const trav = await pub.get('/img/..%2f..%2fpackage.json');
     assert.ok([400, 404].includes(trav.status));
     assert.equal((await pub.get('/uploads/..%2f..%2fpackage.json')).status >= 400, true);

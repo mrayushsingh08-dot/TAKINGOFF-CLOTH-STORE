@@ -108,7 +108,7 @@ for (const s of samples) {
 // Hero (portrait): arch window with a shirt on a hanger line
 const hero = samples.find((s) => s.slug === 'linen-blend-shirt');
 fs.writeFileSync(
-  path.join(OUT, 'hero.svg'),
+  path.join(OUT, 'hero.png'),
   `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Linen shirt on a hanger">
   <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe8dc"/><stop offset="1" stop-color="#ddd3c3"/></linearGradient></defs>
   <rect width="800" height="1000" fill="url(#g)"/>

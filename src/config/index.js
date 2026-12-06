@@ -93,7 +93,7 @@ const config = {
     facebook: str('SHOP_FACEBOOK', ''),
     upiId: str('SHOP_UPI_ID', ''),
     countryCode: str('COUNTRY_CODE', '91').replace(/\D/g, '') || '91',
-    heroImage: str('HERO_IMAGE', '/img/hero.svg'),
+    heroImage: str('HERO_IMAGE', '/img/hero.png'),
     heroTitle: str('HERO_TITLE', 'Clothing made to be lived in.'),
     heroSubtitle: str(
       'HERO_SUBTITLE',
