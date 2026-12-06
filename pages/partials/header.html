@@ -1,33 +1,80 @@
+
 <a class="skip-link" href="#main">Skip to content</a>
+
 <header class="site-header" id="site-header">
-  <div class="announce">Cash on Delivery &nbsp;·&nbsp; Order support on WhatsApp</div>
+  <div class="announce">
+    Cash on Delivery &nbsp;·&nbsp; Order support on WhatsApp
+  </div>
+
   <div class="container header-inner">
-    <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    <button
+      class="icon-btn menu-toggle"
+      type="button"
+      aria-label="Open menu"
+      aria-expanded="false"
+      aria-controls="primary-nav"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16"/>
+      </svg>
     </button>
-    <a class="logo" href="/" aria-label="{{TAKEOFF CLOTHING}} home">
-      <span class="logo-mark" aria-hidden="true">{{shopInitial}}</span>
-      <span class="logo-text">TAKEOFF CLOTHING</span>
+
+    <!-- TAKEOFF LOGO -->
+    <a class="logo" href="/" aria-label="TAKEOFF CLOTHING home">
+      <img
+        src="/img/image.png"
+        alt="TAKEOFF CLOTHING"
+        class="logo-image"
+      >
     </a>
+
     <nav id="primary-nav" class="nav" aria-label="Main">
       <a href="/">Home</a>
       <a href="/shop">Shop</a>
       <a href="/collections">Collections</a>
       <a href="/contact">Contact</a>
     </nav>
+
     <div class="header-actions">
-      <button class="icon-btn search-toggle" type="button" aria-label="Search" aria-expanded="false" aria-controls="header-search">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <button
+        class="icon-btn search-toggle"
+        type="button"
+        aria-label="Search"
+        aria-expanded="false"
+        aria-controls="header-search"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.5"/>
+          <path d="m16 16 4.5 4.5"/>
+        </svg>
       </button>
+
       <a class="icon-btn cart-link" href="/cart" aria-label="Shopping cart">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 8h14l-1 12H6L5 8z"/>
+          <path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>
+        </svg>
         <span class="cart-count" data-cart-count hidden>0</span>
       </a>
     </div>
   </div>
-  <form class="header-search" id="header-search" action="/shop" method="get" role="search">
+
+  <form
+    class="header-search"
+    id="header-search"
+    action="/shop"
+    method="get"
+    role="search"
+  >
     <div class="container header-search-inner">
-      <input type="search" name="q" placeholder="Search shirts, kurtas, dresses…" aria-label="Search products" autocomplete="off" maxlength="60">
+      <input
+        type="search"
+        name="q"
+        placeholder="Search shirts, kurtas, dresses…"
+        aria-label="Search products"
+        autocomplete="off"
+        maxlength="60"
+      >
       <button class="btn btn-dark" type="submit">Search</button>
     </div>
   </form>

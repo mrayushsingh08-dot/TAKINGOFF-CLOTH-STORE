@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -7,14 +8,42 @@
 <body class="admin-body login-body">
 <main class="login-wrap">
   <form class="login-card" id="login-form" novalidate>
-    <div class="login-brand"><span class="logo-mark" aria-hidden="true">{{shopInitial}}</span><h1>{{shopName}}</h1><p class="muted">Shop owner login</p></div>
-    <div class="field"><label for="username">Username</label><input id="username" name="username" type="text" autocomplete="username" autocapitalize="none" required autofocus></div>
-    <div class="field"><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required></div>
+
+    <div class="login-brand">
+      <img
+        src="/img/image.png"
+        alt="TAKEOFF CLOTHING"
+        class="login-logo-image"
+      >
+      <h1>{{shopName}}</h1>
+      <p class="muted">Shop owner login</p>
+    </div>
+
+    <div class="field">
+      <label for="username">Username</label>
+      <input id="username" name="username" type="text"
+        autocomplete="username" autocapitalize="none"
+        required autofocus>
+    </div>
+
+    <div class="field">
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password"
+        autocomplete="current-password" required>
+    </div>
+
     <p class="form-error" id="login-error" role="alert" hidden></p>
-    <button class="btn btn-dark btn-block btn-lg" type="submit" id="login-btn">Log in</button>
-    <a class="link-arrow" href="/" style="justify-self:center">&larr; Back to store</a>
+
+    <button class="btn btn-dark btn-block btn-lg"
+      type="submit" id="login-btn">Log in</button>
+
+    <a class="link-arrow" href="/" style="justify-self:center">
+      &larr; Back to store
+    </a>
+
   </form>
 </main>
+
 <script src="/js/admin/login.js" defer></script>
 </body>
 </html>
