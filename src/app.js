@@ -110,6 +110,7 @@ function createRequestHandler() {
     try {
       url = new URL(req.url, 'http://localhost');
       pathname = decodeURIComponent(url.pathname);
+      console.log('[ROUTE DEBUG]', req.method, req.url, '=>', pathname);
     } catch {
       return json(res, 400, { error: 'Bad request' });
     }
